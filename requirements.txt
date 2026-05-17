@@ -1,0 +1,11 @@
+(
+echo numpy
+echo scipy
+echo h5py
+echo matplotlib
+echo seaborn
+echo pandas
+echo scikit-learn
+echo jupyter
+echo tqdm
+) > requirements.txt
